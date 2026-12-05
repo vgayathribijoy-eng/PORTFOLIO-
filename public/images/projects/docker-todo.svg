@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071124" />
+      <stop offset="100%" stop-color="#0e1b38" />
+    </linearGradient>
+    <linearGradient id="accent5" x1="180" y1="90" x2="620" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg5)" />
+  <circle cx="400" cy="225" r="190" fill="#3b82f6" opacity="0.12" />
+  <!-- Container stack -->
+  <rect x="180" y="190" width="95" height="65" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5" />
+  <rect x="290" y="190" width="95" height="65" rx="10" fill="#0f172a" stroke="#3b82f6" stroke-width="2.5" />
+  <rect x="400" y="190" width="95" height="65" rx="10" fill="#0f172a" stroke="#8b5cf6" stroke-width="2.5" />
+  <rect x="235" y="112" width="95" height="65" rx="10" fill="#0f172a" stroke="#22d3ee" stroke-width="2.5" />
+  <rect x="345" y="112" width="95" height="65" rx="10" fill="#0f172a" stroke="#60a5fa" stroke-width="2.5" />
+  <text x="206" y="227" fill="#67e8f9" font-family="monospace" font-size="13">WEB</text>
+  <text x="318" y="227" fill="#93c5fd" font-family="monospace" font-size="13">API</text>
+  <text x="434" y="227" fill="#c4b5fd" font-family="monospace" font-size="13">DB</text>
+  <text x="256" y="149" fill="#67e8f9" font-family="monospace" font-size="13">APP</text>
+  <text x="364" y="149" fill="#93c5fd" font-family="monospace" font-size="13">ENV</text>
+  <!-- Container platform wave -->
+  <path d="M140 278 H545 C585 278 625 258 655 232 C645 288 605 340 490 348 H220 C165 348 140 315 140 278Z" fill="#0c2444" stroke="url(#accent5)" stroke-width="3" />
+  <!-- Checkmark task badge -->
+  <rect x="520" y="95" width="150" height="90" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2" />
+  <circle cx="552" cy="126" r="9" fill="#10b981" />
+  <path d="M548 126 L551 129 L557 123" stroke="#06281e" stroke-width="2.2" stroke-linecap="round" />
+  <rect x="572" y="121" width="76" height="10" rx="5" fill="#cbd5e1" />
+  <circle cx="552" cy="156" r="9" stroke="#38bdf8" stroke-width="2" />
+  <rect x="572" y="151" width="60" height="10" rx="5" fill="#64748b" />
+  <!-- HUD -->
+  <rect x="44" y="40" width="250" height="38" rx="10" fill="#0f172a" stroke="#1e3a5f" />
+  <text x="64" y="64" fill="#67e8f9" font-family="monospace" font-size="14">DOCKER_COMPOSE :: UP</text>
+</svg>

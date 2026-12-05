@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07131e" />
+      <stop offset="55%" stop-color="#0d1b2a" />
+      <stop offset="100%" stop-color="#0b1228" />
+    </linearGradient>
+    <linearGradient id="accent2" x1="150" y1="80" x2="650" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg2)" />
+  <!-- Perspective field grid -->
+  <g stroke="#164e63" stroke-width="1.5" opacity="0.45">
+    <path d="M120 390 L260 250 H540 L680 390 Z" fill="#082f49" fill-opacity="0.35" />
+    <path d="M210 390 L300 250 M305 390 L350 250 M400 390 V250 M495 390 L450 250 M590 390 L500 250" />
+    <path d="M165 345 H635 M212 298 H588" />
+  </g>
+  <!-- Scan cone -->
+  <path d="M400 185 L285 335 H515 L400 185Z" fill="#06b6d4" opacity="0.12" />
+  <path d="M400 185 L285 335 M400 185 L515 335" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.6" />
+  <!-- Drone body -->
+  <path d="M300 135 L360 155 M500 135 L440 155 M310 190 L360 170 M490 190 L440 170" stroke="#94a3b8" stroke-width="5" stroke-linecap="round" />
+  <ellipse cx="300" cy="132" rx="42" ry="8" fill="#38bdf8" fill-opacity="0.25" stroke="#38bdf8" stroke-width="2" />
+  <ellipse cx="500" cy="132" rx="42" ry="8" fill="#38bdf8" fill-opacity="0.25" stroke="#38bdf8" stroke-width="2" />
+  <ellipse cx="310" cy="190" rx="38" ry="7" fill="#8b5cf6" fill-opacity="0.25" stroke="#a78bfa" stroke-width="2" />
+  <ellipse cx="490" cy="190" rx="38" ry="7" fill="#8b5cf6" fill-opacity="0.25" stroke="#a78bfa" stroke-width="2" />
+  <rect x="355" y="142" width="90" height="42" rx="14" fill="#0f172a" stroke="url(#accent2)" stroke-width="3" />
+  <circle cx="400" cy="163" r="9" fill="#06b6d4" />
+  <circle cx="400" cy="163" r="4" fill="#e0f2fe" />
+  <!-- HUD Telemetry -->
+  <rect x="44" y="40" width="230" height="38" rx="10" fill="#0f172a" stroke="#1e3a5f" />
+  <text x="64" y="64" fill="#67e8f9" font-family="monospace" font-size="14">UAV_AUTOPILOT :: ACTIVE</text>
+  <rect x="546" y="40" width="210" height="38" rx="10" fill="#0f172a" stroke="#1e3a5f" />
+  <text x="566" y="64" fill="#93c5fd" font-family="monospace" font-size="14">NDVI_SCAN :: FIELD_A</text>
+</svg>
